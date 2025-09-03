@@ -45,8 +45,8 @@ The Coronary Plaque Detection System is a state-of-the-art AI solution that auto
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/coronary-plaque-detection.git
-cd coronary-plaque-detection
+git clone https://github.com/II-MohamedGad-II/Coronary-Plaques-Detection.git
+cd Coronary-Plaques-Detection
 
 # Install dependencies
 pip install -r requirements.txt
@@ -267,8 +267,8 @@ We welcome contributions! Please see our contributing guidelines:
 ### Development Setup
 ```bash
 # Clone for development
-git clone https://github.com/yourusername/coronary-plaque-detection.git
-cd coronary-plaque-detection
+git clone https://github.com/II-MohamedGad-II/Coronary-Plaques-Detection.git
+cd Coronary-Plaques-Detection
 
 # Create virtual environment
 python -m venv venv
@@ -288,8 +288,8 @@ This software is for research and educational purposes only. It is not intended 
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/coronary-plaque-detection/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/coronary-plaque-detection/discussions)
+- **Issues**: [GitHub Issues](https://github.com/II-MohamedGad-II/Coronary-Plaques-Detection/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/II-MohamedGad-II/Coronary-Plaques-Detection/discussions)
 - **Documentation**: See `USER_GUIDE.md` for detailed instructions
 
 ## 🙏 Acknowledgments
